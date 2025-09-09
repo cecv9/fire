@@ -1,4 +1,5 @@
 // Import the functions you need from the SDKs you need
+
 import { initializeApp } from "firebase/app";
 import { getAuth } from "firebase/auth";
 import { getFirestore } from "firebase/firestore"
@@ -7,14 +8,12 @@ import { getFirestore } from "firebase/firestore"
 
 // Your web app's Firebase configuration
 const firebaseConfig = {
-  
-  apiKey: import.meta.env.VITE_API_KEY,
-  authDomain: import.meta.env.VITE_AUTH_DOMAIN,
-  projectId: import.meta.env.VITE_PROJECT_ID,
-  storageBucket: import.meta.env.VITE_STORAGE_BUCKET,
-  messagingSenderId: import.meta.env.VITE_MESSAGING_SENDER_ID,
-  appId: import.meta.env.VITE_APP_ID
-
+  apiKey: "AIzaSyB8HMTL2EOOpfRKl1BrNNI-hd-Re0Uipz4",
+  authDomain: "miproyecto-cfc2c.firebaseapp.com",
+  projectId: "miproyecto-cfc2c",
+  storageBucket: "miproyecto-cfc2c.firebasestorage.app",
+  messagingSenderId: "804958078674",
+  appId: "1:804958078674:web:59d68994a940390f8b8f0b"
 };
 
 // Initialize Firebase
